@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Foundational research and personas</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../../../Style/base.css">
+    <link rel="stylesheet" href="../../../Style/components.css">
+    <link rel="stylesheet" href="../../../Style/pages.css">
+
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center" href="mailto:kive7791@colorado.edu">
+                <img src="../../../Assets/Logo.png" alt="Kira Velez Logo" width="45" height="45"
+                    class="d-inline-block align-text-top me-2" />
+                Kira Velez
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../../Homepage.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../../Resume.html">Resume</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../../CodingProjects.html">Coding projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="../../CaseStudies.html">Case studies</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO / COVER SECTION -->
+    <header class="page-hero">
+        <div class="container page-container py-5">
+            <button class="btn btn-secondary mb-4" onclick="history.back()">&#8592; Back to STARZ internship
+                overview</button>
+
+            <div class="row align-items-center g-4">
+                <!-- Text -->
+                <div class="col-lg-5">
+                    <h1 class="display-5 fw-bold">Foundational research &amp; personas</h1>
+
+                    <p class="lead mt-3">
+                        In this project, I conducted foundational user research to better understand STARZ users viewing
+                        behaviors,
+                        motivations, and pain points. Then synthesized the findings into three data-backed personas to
+                        support longer-term
+                        product and content strategy.
+                    </p>
+
+                    <p class="mb-0">
+                        <strong>Role:</strong> UX Researcher<br />
+                        <strong>Responsibilities:</strong> Pre-screening questions (Qualtrics), recruiting screener
+                        &amp; scheduling
+                        (User Interviews), moderated usability testing, follow-up questions captured via UserZoom, study
+                        documentation, synthesis, and reporting.
+                    </p>
+                </div>
+
+                <!-- Hero Carousel -->
+                <div class="col-lg-7">
+                    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"
+                                aria-current="true" aria-label="Persona 1"></button>
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"
+                                aria-label="Persona 2"></button>
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"
+                                aria-label="Persona 3"></button>
+                        </div>
+
+                        <div class="carousel-inner">
+                            <!-- Slide 1 -->
+                            <div class="carousel-item active">
+                                <img src="../../../Assets/STARZ/FoundationalResearch/ContentDrivenOriginalWatcher.png"
+                                    class="d-block hero-media" alt="Persona poster: Content-Driven Original Watcher" />
+                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                                    <h5 class="mb-1">Persona 1: Content-Driven Original Watcher</h5>
+                                    <p class="mb-0">
+                                        Deeply loyal to STARZ Originals; high engagement when flagship series are
+                                        active.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Slide 2 -->
+                            <div class="carousel-item">
+                                <img src="../../../Assets/STARZ/FoundationalResearch/FamilyFocusBingeWatcher.png"
+                                    class="d-block hero-media" alt="Persona poster: Family-Focused Binger" />
+                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                                    <h5 class="mb-1">Persona 2: Family-Focused Binger</h5>
+                                    <p class="mb-0">
+                                        Watches primarily at night; values easy access, shared accounts/devices, and
+                                        predictable binge
+                                        experiences.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Slide 3 -->
+                            <div class="carousel-item">
+                                <img src="../../../Assets/STARZ/FoundationalResearch/FlexibleExplorer.png"
+                                    class="d-block hero-media" alt="Persona poster: Flexible Explorer" />
+                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                                    <h5 class="mb-1">Persona 3: Flexible Explorer</h5>
+                                    <p class="mb-0">
+                                        Mobile-first and exploratory; values low-friction discovery across genres and
+                                        platforms.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+
+                        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+
+                    <p class="small text-muted mt-2 mb-0">
+                        These posters are the final visual outputs STARZ lead researcher, Leslie Salazar-Bushell,
+                        created later using this research. Shared here
+                        with
+                        permission.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="py-5">
+        <div class="container">
+            <!-- SUMMARY / ROLE / CHALLENGE -->
+            <section class="mb-5">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <h2 class="h4">Summary</h2>
+                        <p>
+                            The goal was to establish a clearer, shared understanding of STARZ users beyond individual
+                            shows: how they choose content, when and where they watch, and what drives retention vs.
+                            churn. I combined
+                            screening, moderated research, and survey-based inputs to identify patterns and validate
+                            three core personas that STARZ could use as a long-term framework for product and content
+                            decisions.
+                        </p>
+                        <p class="mb-0">
+                            <strong>Outcome:</strong> Three validated personas with observed differences in motivation,
+                            viewing habits,
+                            and pain points; used to inform future strategy.
+                        </p>
+                    </div>
+
+                    <div class="col-md-4">
+                        <h2 class="h4">My Role</h2>
+                        <p>
+                            I led the research execution and synthesis, translating stakeholder questions into a
+                            structured plan and
+                            consistent question set that could be used across participants without bias.
+                        </p>
+                        <ul class="mb-0">
+                            <li>Built pre-screening questions in <strong>Qualtrics</strong> to support recruiting</li>
+                            <li>Managed participant screener &amp; scheduling via <strong>User Interviews</strong></li>
+                            <li>Conducted <strong>moderated</strong> usability interviews and captured follow-ups in
+                                <strong>UserZoom</strong>
+                            </li>
+                            <li>Documented sessions, synthesized themes, and produced a clear report for stakeholders
+                            </li>
+                            <li>Incorporated (non-shareable) inputs from internal teams to shape what to look for, while
+                                keeping personas
+                                focused on people, not individual STARZ titles</li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-4">
+                        <h2 class="h4">The Challenge</h2>
+                        <p>
+                            Timing and experience constraints shaped this work. I had about five weeks remaining at
+                            STARZ while also
+                            completing the Title Art research I’d already committed to. I had never created a persona
+                            before, and had
+                            to learn what personas are, how to build them responsibly, and how to synthesize data
+                            quickly.
+                        </p>
+                        <p class="mb-0">
+                            Another challenge was encouraging richer stories about app usage while staying consistent
+                            and fair across
+                            participants (avoiding one-off questions that others didn’t receive). Support from my mentor
+                            and manager,
+                            Leslie Salazar-Bushell, was critical as I built the skills and confidence to do the work
+                            well.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- STUDY APPROACH -->
+            <section class="mb-5" id="approach">
+                <h2 class="h3 mb-3">Study approach</h2>
+
+                <div class="row g-4">
+                    <div class="col-lg-7">
+                        <h3 class="h5">Method &amp; tools</h3>
+                        <ul class="mb-3">
+                            <li><strong>Pre-screen:</strong> Qualtrics</li>
+                            <li><strong>Recruiting &amp; scheduling:</strong> User Interviews</li>
+                            <li><strong>Sessions:</strong> Moderated usability interviews + follow-up questions captured
+                                in UserZoom</li>
+                            <li><strong>Outputs:</strong> Documentation, synthesis, and a persona framework delivered to
+                                stakeholders</li>
+                        </ul>
+
+                        <h3 class="h5">What I was trying to learn</h3>
+                        <ul class="mb-0">
+                            <li>Viewing behaviors and motivations (why users come to STARZ and what keeps them)</li>
+                            <li>Discovery patterns (how users find content and what “good recommendations” mean to them)
+                            </li>
+                            <li>Subscription habits (churn/return triggers, promo behavior, device/account management)
+                            </li>
+                            <li>Pain points that block engagement (friction, overwhelm, unclear organization)</li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-5">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">Key result</h3>
+                            <p class="mb-2">
+                                The research validated three core personas (used later to create the posters shown
+                                above):
+                            </p>
+                            <ul class="mb-0">
+                                <li><strong>Flexible Explorer</strong> (40.2%)</li>
+                                <li><strong>Content-Driven Original Watchers</strong> (38.1%)</li>
+                                <li><strong>Family-Focused Binger</strong> (21.7%)</li>
+                            </ul>
+                            <p class="small text-muted mt-2 mb-0">
+                                Percentages from internship presentation materials.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- QUESTION DEVELOPMENT ARTIFACT -->
+            <section class="mb-5" id="artifact">
+                <h2 class="h3 mb-3">Question development artifact</h2>
+
+                <p class="mb-3">
+                    To keep the research structured and consistent, I gathered stakeholder questions and my own prompts,
+                    then
+                    synthesized them into themes and a reusable interview guide. The FigJam also documents my timeline
+                    constraints,
+                    early notes, and how the moderated session questions evolved.
+                </p>
+
+                <!-- Click-to-enlarge + link out -->
+                <div class="row g-4 align-items-start">
+                    <div class="col-lg-8">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#figjamModal">
+                            <img src="../../../Assets/STARZ/FoundationalResearch/StakeholderQuestions.png"
+                                class="img-fluid rounded shadow-sm"
+                                alt="FigJam artifact showing question synthesis themes" />
+                        </a>
+                        <p class="small text-muted mt-2 mb-0">Click image to enlarge.</p>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="p-4 border rounded-3">
+                            <h3 class="h5">View the full board</h3>
+                            <p class="mb-3">
+                                The board shows the thinking behind the research questions and how themes were
+                                organized.
+                            </p>
+                            <a href="https://www.figma.com/board/H6XQz4xiRlA2otWoEU5Yr8/UXR-Kickoff--User-Persona--Copy-?node-id=0-1&t=L1E3xstOYtGnXzyB-1"
+                                target="_blank" class="btn btn-sm btn-outline-secondary">
+                                Open FigJam
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FINDINGS (LIGHTWEIGHT) -->
+            <section class="mb-5" id="findings">
+                <h2 class="h3 mb-3">What stakeholders gained</h2>
+
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">A shared language for user needs</h3>
+                            <p class="mb-0">
+                                The personas provided a concrete way to discuss “who we’re building for” across product
+                                and UX: grounded in behaviors, motivations, and pain points rather than individual shows
+                                or campaigns.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">A framework that outlives a single project</h3>
+                            <p class="mb-0">
+                                Even when a team can’t act on every insight immediately, foundational research becomes a
+                                reference point
+                                for future tradeoffs, roadmaps, and messaging.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- REFLECTION -->
+            <section class="mb-5" id="reflection">
+                <h2 class="h3 mb-3">Reflection</h2>
+                <p>
+                    Research takes time to run and even more time to synthesize. I would have loved additional time to
+                    visualize
+                    the personas myself, but when I realized I couldn’t, I asked my manager not to let the research die.
+                    We stayed
+                    in touch after I left STARZ, and the three personas were later visualized and put up in the office.
+                    The result
+                    reinforced a key lesson for me: research remains valuable even when stakeholders can’t use all
+                    findings
+                    immediately, because the same evidence may become the deciding input later.
+                </p>
+                <div class="p-4 border rounded-3">
+                    <h3 class="h5 mb-2">Stakeholder feedback</h3>
+                    <p class="mb-2">
+                        “She completed 6 research projects, including a large foundational project in which she defined
+                        3 user personas based
+                        on marketing data and 3 rounds of user interviews.”
+                    </p>
+                    <p class="small text-muted mb-0">— Leslie Salazar-Bushell</p>
+                </div>
+            </section>
+
+            <!-- FigJam Modal (for enlarge) -->
+            <div class="modal fade" id="figjamModal" tabindex="-1" aria-labelledby="figjamModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog modal-xl modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="figjamModalLabel">Question synthesis artifact</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <img src="../../../Assets/STARZ/FoundationalResearch/StakeholderQuestions.png"
+                                class="img-fluid" alt="Enlarged view of question synthesis FigJam artifact" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer text-center py-3 mt-4">
+        <p class="mb-0">&copy; 2026 Kira Velez. All rights reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS bundle -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

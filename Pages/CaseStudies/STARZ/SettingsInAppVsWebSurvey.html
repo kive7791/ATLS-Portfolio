@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Settings in-app vs. web redirection study</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../../../Style/base.css">
+    <link rel="stylesheet" href="../../../Style/components.css">
+    <link rel="stylesheet" href="../../../Style/pages.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center" href="mailto:kive7791@colorado.edu">
+                <img src="../../../Assets/Logo.png" alt="Kira Velez Logo" width="45" height="45"
+                    class="d-inline-block align-text-top me-2">
+                Kira Velez
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../../Homepage.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../../Resume.html">Resume</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../../CodingProjects.html">Coding projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="../../CaseStudies.html">Case studies</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO / COVER SECTION -->
+    <header class="page-hero">
+        <div class="container page-container py-5">
+            <button class="btn btn-secondary mb-4" onclick="history.back()">&#8592; Back to STARZ internship
+                overview</button>
+
+            <div class="row align-items-center g-4">
+                <!-- Text -->
+                <h1 class="display-5 fw-bold">Settings: In-app vs. web redirection</h1>
+
+                <div class="col-lg-5">
+                    <p class="lead mt-3">
+                        This unmoderated usability study evaluated whether users preferred managing account settings
+                        inside the STARZ mobile app or being redirected to a mobile web experience. I measured task
+                        success, time on task, and qualitative feedback to identify friction points and inform product
+                        recommendations.
+                    </p>
+
+                    <p class="mb-0">
+                        <strong>Role:</strong> UX Researcher<br>
+                        <strong>Responsibilities:</strong> Study planning, question development, unmoderated usability
+                        testing (UserZoom), participant task analysis, documentation, reporting, and stakeholder
+                        presentation.
+                    </p>
+                </div>
+
+                <!-- Quote "Carousel" -->
+                <div class="col-lg-7">
+                    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="8000">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"
+                                aria-current="true" aria-label="Quote 1"></button>
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"
+                                aria-label="Quote 2"></button>
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"
+                                aria-label="Quote 3"></button>
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"
+                                aria-label="Quote 4"></button>
+                        </div>
+
+                        <div class="carousel-inner">
+                            <!-- Slide 1 -->
+                            <div class="carousel-item active">
+                                <div class="quote-slide">
+                                    <blockquote>
+                                        “It doesn’t make sense that I can’t just make changes within the app and that it
+                                        takes me to my web browser.”
+                                    </blockquote>
+                                    <div class="quote-attrib">Participant feedback (Task 1)</div>
+
+                                    <div class="carousel-caption quote-caption">
+                                        <div class="caption-card">
+                                            <strong>Impact:</strong> Redirection created “context switching” friction
+                                            and
+                                            reduced perceived control. This directly supported recommending a more
+                                            in-app settings experience (or a reduced-redirection approach).
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 2 -->
+                            <div class="carousel-item">
+                                <div class="quote-slide">
+                                    <blockquote>
+                                        “You can lose track of where you are.”
+                                    </blockquote>
+                                    <div class="quote-attrib">Participant feedback (Task 1)</div>
+
+                                    <div class="carousel-caption quote-caption">
+                                        <div class="caption-card">
+                                            <strong>Impact:</strong> Even when users could complete tasks, the app to
+                                            web
+                                            handoff increased disorientation. Recommendation: reduce handoffs and make
+                                            the state change unmistakable and recoverable (clear back path, consistent
+                                            UI cues).
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 3 -->
+                            <div class="carousel-item">
+                                <div class="quote-slide">
+                                    <blockquote>
+                                        “It kept jumping to my browser while I was trying to update the email.”
+                                    </blockquote>
+                                    <div class="quote-attrib">Participant feedback (Task 1)</div>
+
+                                    <div class="carousel-caption quote-caption">
+                                        <div class="caption-card">
+                                            <strong>Impact:</strong> The redirect broke the “single flow” mental model.
+                                            Recommendation: prioritize a unified path (in-app) or improve continuity
+                                            (auto-login / seamless handoff) to keep users moving.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 4 -->
+                            <div class="carousel-item">
+                                <div class="quote-slide">
+                                    <blockquote>
+                                        “The account here is fine, but if I’m going to subscription management, I don’t
+                                        think
+                                        offers should be above my actual plan… that confuses me.”
+                                    </blockquote>
+                                    <div class="quote-attrib">Participant feedback (Task 3)</div>
+
+                                    <div class="carousel-caption quote-caption">
+                                        <div class="caption-card">
+                                            <strong>Impact:</strong> Content ordering on the web view caused users to
+                                            misinterpret what they were seeing. Recommendation: ensure subscription and
+                                            billing details are visually primary, with offers clearly secondary.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+
+                        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="py-5">
+        <div class="container">
+
+            <!-- SUMMARY / ROLE / CHALLENGE -->
+            <section class="mb-5">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <h2 class="h4">Summary</h2>
+                        <p>
+                            The goal of this study was to understand how users engage with settings on mobile, including
+                            how often they access settings, how easily they complete common account tasks, and whether
+                            they prefer completing settings flows in-app or via web redirection. The study captured task
+                            success/failure, time on task, and qualitative feedback through an unmoderated UserZoom
+                            experience.
+                        </p>
+                    </div>
+
+                    <div class="col-md-4">
+                        <h2 class="h4">My Role</h2>
+                        <p>
+                            As the UX Researcher on this project, I was responsible for:
+                        </p>
+                        <ul>
+                            <li>Developing research objectives and success metrics</li>
+                            <li>Synthesizing early stakeholder goals into measurable study questions</li>
+                            <li>Building the unmoderated UserZoom study</li>
+                            <li>Analyzing quantitative metrics (task success & completion time)</li>
+                            <li>Identifying qualitative friction points</li>
+                            <li>Documenting findings and presenting recommendations to stakeholders</li>
+                        </ul>
+                        <p>
+                            This was my first project at STARZ, and it required building the confidence to clearly
+                            advocate for user pain points in conversations with product and design stakeholders.
+                        </p>
+
+
+                    </div>
+
+                    <div class="col-md-4">
+                        <h2 class="h4">The Challenge</h2>
+                        <p>
+                            One of the biggest challenges in this project was translating user friction into language
+                            that felt actionable and impactful to stakeholders. While some participants completed tasks
+                            successfully, others experienced visibility issues after redirection, including difficulty
+                            locating settings information once transferred to the web environment.
+                        </p>
+                        <p>
+                            These inconsistencies created a gap between perceived success and actual user comfort. My
+                            responsibility was to surface these pain points clearly and confidently, even when the
+                            issues were subtle.
+                        </p>
+                        <p>
+                            This project ultimately strengthened my ability to advocate for users in a stakeholder
+                            environment and reinforced the importance of presenting research insights with clarity and
+                            conviction.
+                        </p>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- RESEARCH OVERVIEW -->
+            <section class="mb-5" id="research">
+                <h2 class="h3 mb-3">Study approach</h2>
+
+                <div class="row g-4">
+                    <div class="col-lg-7">
+                        <h3 class="h5">Method</h3>
+                        <ul class="mb-3">
+                            <li><strong>Type:</strong> Remote, unmoderated usability study (UserZoom)</li>
+                            <li><strong>Environment:</strong> Participants used their personal mobile devices</li>
+                            <li><strong>Data captured:</strong> task success/failure, time on task, observations, and
+                                qualitative feedback</li>
+                            <li><strong>Focus:</strong> how redirection affects usability and preference for in-app vs.
+                                web settings</li>
+                        </ul>
+
+                        <h3 class="h5">Tasks tested</h3>
+                        <ol class="mb-0">
+                            <li>Update email address</li>
+                            <li>Manage / remove devices</li>
+                            <li>Find subscription and billing information</li>
+                        </ol>
+                    </div>
+
+                    <!-- Artifact Section -->
+                    <section class="mb-5">
+                        <h3 class="h5">Question Development & Synthesis</h3>
+                        <p>
+                            I synthesized stakeholder goals and questions into themes
+                            (frequency, task ease, redirection impact, and user preference). These
+                            themes were refined into the final tasks and follow-up questions used
+                            in the UserZoom study.
+                        </p>
+
+                        <!-- Clickable Image -->
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#figjamModal">
+                            <img src="../../../Assets/STARZ/SettingsAppVsWeb/QuestionSynthesis.png"
+                                class="img-fluid rounded shadow-sm"
+                                alt="Affinity mapping and question development artifact">
+                        </a>
+
+                        <p class="small text-muted mt-2">
+                            Click image to enlarge.
+                        </p>
+
+                        <!-- FigJam Link -->
+                        <a href="https://www.figma.com/board/SbyRDj5nsSbeN268pRqOHC/UXR-Kickoff--Settings-in-App-v.-Web--Copy-?node-id=0-1&t=p125uAaYiUVeExnW-1"
+                            target="_blank" class="btn btn-sm btn-outline-secondary mt-2">
+                            View Full FigJam Board
+                        </a>
+                    </section>
+                </div>
+            </section>
+
+            <!-- KEY FINDINGS -->
+            <section class="mb-5" id="findings">
+                <h2 class="h3 mb-3">Key findings</h2>
+
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">Redirection often felt unexpected</h3>
+                            <p class="mb-0">
+                                Many participants noticed the shift from app to browser and described it as disruptive,
+                                confusing, or unnecessary, especially when they were already signed into the app.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">Re-login and continuity breaks reduced task completion</h3>
+                            <p class="mb-0">
+                                Some users encountered extra login steps or lost momentum when the experience moved to
+                                the web, which increased frustration and led to partial or failed completion for certain
+                                tasks.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">Information hierarchy on the web affected comprehension</h3>
+                            <p class="mb-0">
+                                For subscription/billing, users expected their current plan and billing details first.
+                                When offers appeared above plan details, multiple participants interpreted the screen
+                                incorrectly.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">Mobile context matters</h3>
+                            <p class="mb-0">
+                                Users frequently described switching between app and browser as “extra steps” on a
+                                phone,
+                                and some worried about losing their place or accidentally ending sessions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- RECOMMENDATIONS -->
+            <section class="mb-5" id="recommendations">
+                <h2 class="h3 mb-3">Recommendations delivered</h2>
+
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">Reduce redirection for high-frequency settings tasks</h3>
+                            <p class="mb-0">
+                                Prioritize in-app completion for core tasks (account details, devices, billing) to
+                                minimize context switching and confusion.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">If redirection remains, make it seamless</h3>
+                            <p class="mb-0">
+                                Improve continuity so users aren’t forced to re-authenticate and can clearly understand
+                                where they are, how to return, and what changed.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">Clarify hierarchy on subscription/billing screens</h3>
+                            <p class="mb-0">
+                                Ensure current plan and billing information is visually primary; separate promotions so
+                                they don’t look like the user’s active plan.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">Use this research to support release quality</h3>
+                            <p class="mb-0">
+                                Document technical errors and usability breaks found in the flow as “release risks,” and
+                                track them as fixable issues tied to measurable user friction.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- REFLECTION -->
+            <section class="mb-5" id="reflection">
+                <h2 class="h3 mb-3">Reflection</h2>
+                <p>
+                    This study helped me build confidence in advocating for users. For example, by explaining the issues
+                    users faced weren’t just “preferences,” but real breakdowns that blocked users from completing
+                    settings tasks. Presenting the findings to stakeholders and the design team reinforced the value of
+                    clear evidence (recordings, metrics, and quotes) when influencing product direction.
+                </p>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- FIGJAM MODAL -->
+    <div class="modal fade" id="figjamModal" tabindex="-1" aria-labelledby="figjamModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="figjamModalLabel">Question development artifact (FigJam)</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="../../../Assets/STARZ/SettingsAppVsWeb/QuestionSynthesis.png" class="img-fluid rounded"
+                        alt="Enlarged FigJam artifact screenshot">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://www.figma.com/board/SbyRDj5nsSbeN268pRqOHC/UXR-Kickoff--Settings-in-App-v.-Web--Copy-?node-id=0-1&t=p125uAaYiUVeExnW-1"
+                        target="_blank" class="btn btn-primary">
+                        Open FigJam Board
+                    </a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer text-center py-3 mt-4">
+        <p class="mb-0">&copy; 2026 Kira Velez. All rights reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS bundle -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>

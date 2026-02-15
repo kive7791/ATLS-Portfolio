@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Title art research case study</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../../../Style/base.css">
+    <link rel="stylesheet" href="../../../Style/components.css">
+    <link rel="stylesheet" href="../../../Style/pages.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center" href="mailto:kive7791@colorado.edu">
+                <img src="../../../Assets/Logo.png" alt="Kira Velez Logo" width="45" height="45"
+                    class="d-inline-block align-text-top me-2">
+                Kira Velez
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../../Homepage.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../../Resume.html">Resume</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../../CodingProjects.html">Coding projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="../../CaseStudies.html">Case studies</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO / COVER SECTION -->
+    <header class="page-hero">
+        <div class="container page-container py-5">
+            <button class="btn btn-secondary mb-4" onclick="history.back()">&#8592; Back to STARZ internship
+                overview</button>
+
+            <div class="row align-items-center g-4">
+                <!-- Text -->
+                <div class="col-lg-5">
+                    <h1 class="display-5 fw-bold">Title art research</h1>
+
+                    <p class="lead mt-3">
+                        This project evaluated how different title art treatments affected user perception, readability,
+                        and visual attention across STARZ experiences. I combined survey feedback with eye-tracking
+                        analysis (Feng-GUI) to understand what users prefer and what unintentionally pulls attention
+                        away from key information like the title text.
+                    </p>
+
+                    <p class="mb-0">
+                        <strong>Role:</strong> UX Researcher<br>
+                        <strong>Responsibilities:</strong> Study planning, question development (UserZoom),
+                        unmoderated usability testing, research documentation, reporting + analysis, and stakeholder
+                        readout.
+                    </p>
+                </div>
+
+                <!-- Hero Carousel -->
+                <div class="col-lg-7">
+                    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"
+                                aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"
+                                aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"
+                                aria-label="Slide 3"></button>
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"
+                                aria-label="Slide 4"></button>
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4"
+                                aria-label="Slide 5"></button>
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="5"
+                                aria-label="Slide 6"></button>
+                        </div>
+
+                        <div class="carousel-inner rounded overflow-hidden shadow-sm">
+
+                            <!-- 1: Platform-specific (App) -->
+                            <div class="carousel-item active">
+                                <img src="../../../Assets/STARZ/TitleArt/Scarface-PlatformSpecific.png"
+                                    class="d-block w-100 hero-carousel-img"
+                                    alt="Platform-specific title art example (STARZ app)">
+                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                                    <h5 class="mb-1">Platform-specific title art (App)</h5>
+                                    <p class="mb-0">Example of what users saw in the STARZ application.</p>
+                                </div>
+                            </div>
+
+                            <!-- 2: Studio Standard -->
+                            <div class="carousel-item">
+                                <img src="../../../Assets/STARZ/TitleArt/scarface_StudioStandard.png"
+                                    class="d-block w-100 hero-carousel-img" alt="Studio standard title art example">
+                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                                    <h5 class="mb-1">Studio standard title art</h5>
+                                    <p class="mb-0">Baseline comparison for preference + readability.</p>
+                                </div>
+                            </div>
+
+                            <!-- 3: Where shown (Asset Detail Page) -->
+                            <div class="carousel-item">
+                                <img src="../../../Assets/STARZ/TitleArt/detailsPage_Scarface.png"
+                                    class="d-block w-100 hero-carousel-img"
+                                    alt="Asset detail page example showing title art placement">
+                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                                    <h5 class="mb-1">Placement context: Asset Detail Page</h5>
+                                    <p class="mb-0">Users evaluated how title art works in a detail page layout.</p>
+                                </div>
+                            </div>
+
+                            <!-- 4: Where shown (Carousel) -->
+                            <div class="carousel-item">
+                                <img src="../../../Assets/STARZ/TitleArt/carouselPage_Scarface.png"
+                                    class="d-block w-100 hero-carousel-img"
+                                    alt="Carousel context example showing title art placement">
+                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                                    <h5 class="mb-1">Placement context: Carousel</h5>
+                                    <p class="mb-0">Testing the “in-motion” browsing context where readability matters.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- 5: Where shown (Thumbnail) -->
+                            <div class="carousel-item">
+                                <img src="../../../Assets/STARZ/TitleArt/ThumbnailExample_Scarface.png"
+                                    class="d-block w-100 hero-carousel-img"
+                                    alt="Thumbnail context example showing title art placement">
+                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                                    <h5 class="mb-1">Placement context: Thumbnail</h5>
+                                    <p class="mb-0">Small formats increased the risk of title text being missed.</p>
+                                </div>
+                            </div>
+
+                            <!-- 6: Feng-GUI heatmap -->
+                            <div class="carousel-item">
+                                <img src="../../../Assets/STARZ/TitleArt/Scarface-PlatformSpecific_heatmap.png"
+                                    class="d-block w-100 hero-carousel-img"
+                                    alt="Feng-GUI heatmap analysis showing attention distribution">
+                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                                    <h5 class="mb-1">Eye-tracking (Feng-GUI) artifact</h5>
+                                    <p class="mb-0">Graphical elements often pulled attention away from the title text.
+                                    </p>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+
+                        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+
+                    <p class="small text-muted mt-2 mb-0">
+                        Carousel includes examples participants evaluated: platform-specific vs. studio standard,
+                        placement context (detail page / carousel / thumbnail), and Feng-GUI attention artifacts.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="py-5">
+        <div class="container">
+
+            <!-- SUMMARY / ROLE / CHALLENGE -->
+            <section class="mb-5">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <h2 class="h4">Summary</h2>
+                        <p>
+                            The goal of this research was to understand how title art style and layout affect user
+                            perception and comprehension, especially when artwork is used across multiple contexts.
+                            I evaluated visual appeal, layout impact, and readability using participant surveys and
+                            Feng-GUI eye-tracking artifacts to highlight attention risks.
+                        </p>
+                    </div>
+
+                    <div class="col-md-4">
+                        <h2 class="h4">My Role</h2>
+                        <p class="mb-2">
+                            As the UX Researcher, I owned the end-to-end research workstream:
+                        </p>
+                        <ul class="mb-3">
+                            <li>Reviewed prior title art research and stakeholder concerns to define gaps</li>
+                            <li>Designed a multi-part study in UserZoom (question wording, order, and tasks)</li>
+                            <li>Documented the plan and maintained testing documentation</li>
+                            <li>Analyzed qualitative feedback + quantitative patterns</li>
+                            <li>Produced reporting for stakeholders and presented findings</li>
+                            <li>Ran Feng-GUI tests to support readability and attention insights</li>
+                        </ul>
+                        <p class="mb-0">
+                            A key learning for me was recognizing when I needed a design partner to create polished,
+                            controlled designs so we could test variations.
+                        </p>
+                    </div>
+
+                    <div class="col-md-4">
+                        <h2 class="h4">The Challenge</h2>
+                        <p>
+                            The biggest challenge was aligning new research with existing evidence. I had to review
+                            prior title art research, understand why stakeholders wanted platform-specific art used
+                            broadly, and identify where new studies could clarify the decision.
+                        </p>
+                        <p>
+                            When sharing results, I received pushback that the order/wording of questions may have
+                            influenced reactions. I also had to manage intercept survey volume (pushing distribution to
+                            collect enough data) while filtering out responses that didn’t answer questions and instead
+                            included insults directed at the researcher (me).
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- STUDY APPROACH -->
+            <section class="mb-5" id="research">
+                <h2 class="h3 mb-3">Study approach</h2>
+
+                <div class="row g-4">
+                    <div class="col-lg-7">
+                        <h3 class="h5">Method</h3>
+                        <ul class="mb-3">
+                            <li><strong>Type:</strong> Surveys + unmoderated testing (UserZoom)</li>
+                            <li><strong>Focus areas:</strong> visual appeal, layout impact, and readability</li>
+                            <li><strong>Artifacts:</strong> platform-specific vs. studio standard examples + placement
+                                contexts</li>
+                            <li><strong>Analysis:</strong> qualitative themes, quantitative patterns, and Feng-GUI
+                                eye-tracking outputs</li>
+                        </ul>
+
+                        <h3 class="h5">What participants evaluated</h3>
+                        <ol class="mb-0">
+                            <li>Platform-specific title art (what STARZ showed in the app)</li>
+                            <li>Studio standard title art (baseline / comparison)</li>
+                            <li>Where platform-specific title art is appropriate (detail page, carousel, thumbnail)</li>
+                        </ol>
+                    </div>
+
+                    <div class="col-lg-5">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">Why this mattered</h3>
+                            <p class="mb-0">
+                                Stakeholders needed clearer evidence on when platform-specific title art helps the
+                                experience and when it creates readability or attention tradeoffs that could impact
+                                browsing and selection behavior.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- QUESTION DEVELOPMENT ARTIFACT -->
+            <section class="mb-5" id="artifact">
+                <h2 class="h3 mb-3">Question development & synthesis</h2>
+
+                <p class="mb-3">
+                    This FigJam shows the stakeholder and researcher questions collected during kickoff. I synthesized
+                    them into themes, refined them into survey sections, and ordered them to support a consistent
+                    participant flow. (This is included to show the reasoning behind how the questions were built.)
+                </p>
+
+                <a href="#" data-bs-toggle="modal" data-bs-target="#figjamModal">
+                    <img src="../../../Assets/STARZ/TitleArt/StakeholderQuestions.png"
+                        class="img-fluid rounded shadow-sm"
+                        alt="FigJam question synthesis artifact for title art research">
+                </a>
+
+                <p class="small text-muted mt-2">
+                    Click to enlarge. You can also view the full FigJam board.
+                </p>
+
+                <a href="https://www.figma.com/board/VQKnYqDmSTMdaf5KYWzYK7/UXR-Kickoff--Title-Art-Survey--Copy-?node-id=0-1&t=LLB7lVqSfHWSC0gw-1"
+                    target="_blank" class="btn btn-sm btn-outline-secondary">
+                    View Full FigJam Board
+                </a>
+            </section>
+
+            <!-- KEY FINDINGS -->
+            <section class="mb-5" id="findings">
+                <h2 class="h3 mb-3">Key findings</h2>
+
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">Visual appeal favored “world-building” art</h3>
+                            <p class="mb-0">
+                                Participants tended to prefer artwork that felt immersive and supported the story
+                                world, but preference alone wasn’t enough if the title became hard to read.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">Readability issues became the deciding factor</h3>
+                            <p class="mb-0">
+                                Across contexts, readability and quick recognition mattered, particularly in smaller
+                                formats like thumbnails and carousel tiles.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">Eye-tracking showed attention being pulled away</h3>
+                            <p class="mb-0">
+                                Feng-GUI artifacts indicated that strong graphical elements often drew focus away from
+                                the title text, creating a risk that users miss or misread what they looked at.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">Placement context changed what “works”</h3>
+                            <p class="mb-0">
+                                The same artwork could feel effective on a detail page but become harder to interpret
+                                in carousel or thumbnail contexts where users scan quickly.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- RECOMMENDATIONS -->
+            <section class="mb-5" id="recommendations">
+                <h2 class="h3 mb-3">Recommendations delivered</h2>
+
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">Prioritize readability as a baseline requirement</h3>
+                            <p class="mb-0">
+                                Treat title text clarity as non-negotiable across placements (especially thumbnail and
+                                carousel),
+                                then evaluate visual appeal within those constraints.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">Use platform-specific art selectively by context</h3>
+                            <p class="mb-0">
+                                Recommend context-based usage (detail page vs. carousel vs. thumbnail) rather than
+                                applying platform-specific art universally.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">Partner with design for controlled test stimuli</h3>
+                            <p class="mb-0">
+                                Create consistent, comparable variations so feedback reflects the artwork differences,
+                                not inconsistent layouts or presentation quality.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="p-4 border rounded-3 h-100">
+                            <h3 class="h5">Use research as a decision log (even if not acted on immediately)</h3>
+                            <p class="mb-0">
+                                Document findings so teams can return later when priorities shift and reevaluate whether
+                                broad platform-specific use is worth the tradeoffs.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- REFLECTION -->
+            <section class="mb-5" id="reflection">
+                <h2 class="h3 mb-3">Reflection</h2>
+                <p class="mb-0">
+                    Research is valuable even when stakeholders don’t apply every insight right away. This project
+                    reinforced that strong documentation and clear evidence can become a reference point later,
+                    when teams re-evaluate whether platform-specific title art should be used everywhere or only in the
+                    contexts where it performs best.
+                </p>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- FIGJAM MODAL -->
+    <div class="modal fade" id="figjamModal" tabindex="-1" aria-labelledby="figjamModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="figjamModalLabel">Question development artifact (FigJam)</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="../../../Assets/STARZ/TitleArt/StakeholderQuestions.png" class="img-fluid rounded"
+                        alt="Enlarged FigJam artifact screenshot">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://www.figma.com/board/VQKnYqDmSTMdaf5KYWzYK7/UXR-Kickoff--Title-Art-Survey--Copy-?node-id=0-1&t=u5Z5EkjHxRIh38eD-1"
+                        target="_blank" class="btn btn-primary">
+                        Open FigJam Board
+                    </a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer text-center py-3 mt-4">
+        <p class="mb-0">&copy; 2026 Kira Velez. All rights reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS bundle -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>

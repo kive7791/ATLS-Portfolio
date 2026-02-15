@@ -15,7 +15,7 @@ This website serves as my academic and professional portfolio, showcasing projec
 - Contact integration for professional inquiries
 
 ## Live Demo
-Link: https://kive7791.github.io/My-Site/Pages/Homepage.html 
+Link: https://kive7791.github.io/ATLS-Portfolio/Pages/Homepage.html
 
 ## Author (Me)
 Kira Velez
